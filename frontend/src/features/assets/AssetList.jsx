@@ -1,12 +1,20 @@
-import AssetCard from "./AssetCard";
-const AssetList = ({ assets, statusById }) => {
+import AssetCard from "./AssetCard.jsx";
+
+const AssetList = ({ assets, statusById, onSelect }) => {
+  console.log("render: AssetList");
+
   return (
-    <>
-      <h1>Last Known Good</h1>
-      <p>All data is simulated.</p>
-      {assets.map((asset)=><AssetCard key={asset.id} asset={asset} status={statusById[asset.id]} />)
-    }
-    </>
+    <section>
+      <h2>Assets ({assets.length})</h2>
+      {assets.map((asset) => (
+        <AssetCard
+          key={asset.id}
+          asset={asset}
+          status={statusById[asset.id]}
+          onSelect={onSelect}
+        />
+      ))}
+    </section>
   );
 };
 

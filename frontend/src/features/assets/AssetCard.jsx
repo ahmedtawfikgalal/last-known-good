@@ -1,8 +1,9 @@
 import StatusBadge from "../../shared/StatusBadge"
-const AssetCard = ({asset,status}) =>{
+const AssetCard = ({asset,status,onSelect}) =>{
  
     return(
         <article>
+            {onSelect}
             <StatusBadge status={status}/>
         <p>
             {asset.id}
@@ -16,6 +17,8 @@ const AssetCard = ({asset,status}) =>{
          <p>
             {asset.ratedKw} kW
         </p>
+<button type="button" onClick={()=>onSelect(asset.id)}>  details
+</button>
         </article>
     )
 }
