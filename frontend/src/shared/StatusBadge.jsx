@@ -7,5 +7,5 @@ const LABELS = {
 export default function StatusBadge({ status }) {
   console.log("render: StatusBadge");
 
-  return <span>{LABELS[status] ?? "? Unknown"}</span>;
+  return <span className={`status-${status}`}>{LABELS[status] ?? "? Unknown"}</span>;
 }

@@ -6,6 +6,7 @@ const AssetList = ({ assets, statusById, onSelect }) => {
   return (
     <section>
       <h2>Assets ({assets.length})</h2>
+      <div className="asset-grid">
       {assets.map((asset) => (
         <AssetCard
           key={asset.id}
@@ -14,6 +15,7 @@ const AssetList = ({ assets, statusById, onSelect }) => {
           onSelect={onSelect}
         />
       ))}
+      </div>
     </section>
   );
 };

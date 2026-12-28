@@ -1,27 +1,19 @@
-import StatusBadge from "../../shared/StatusBadge"
-const AssetCard = ({asset,status,onSelect}) =>{
- 
-    return(
-        <article>
-            {onSelect}
-            <StatusBadge status={status}/>
-        <p>
-            {asset.id}
-        </p>
-         <p>
-            {asset.siteId}
-        </p>
-         <p>
-            {asset.type}
-        </p>
-         <p>
-            {asset.ratedKw} kW
-        </p>
-<button type="button" onClick={()=>onSelect(asset.id)}>  details
-</button>
-<input placeholder="Note" />
-        </article>
-    )
-}
+import StatusBadge from "../../shared/StatusBadge.jsx";
 
-export default AssetCard
+const AssetCard = ({ asset, status, onSelect }) => {
+  return (
+    <article className="asset-card">
+      <p className="asset-id">{asset.id}</p>
+      <StatusBadge status={status} />
+      <p>{asset.siteId}</p>
+      <p>
+        {asset.type}, {asset.ratedKw} kW
+      </p>
+      <button type="button" onClick={() => onSelect(asset.id)}>
+        Details
+      </button>
+    </article>
+  );
+};
+
+export default AssetCard;
