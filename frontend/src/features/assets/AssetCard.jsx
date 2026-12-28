@@ -14,7 +14,7 @@ const AssetCard = ({asset,status}) =>{
             {asset.type}
         </p>
          <p>
-            {asset.ratedKw} kw
+            {asset.ratedKw} kW
         </p>
         </article>
     )
