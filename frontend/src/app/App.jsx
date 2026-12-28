@@ -17,6 +17,7 @@ export default function App() {
       <AssetList
         assets={assets}
         statusById={statusById}
+        selectedId={selectedId}
         onSelect={setSelectedId}
       />
     </main>

@@ -1,4 +1,5 @@
 import StatusBadge from "../../shared/StatusBadge.jsx";
+import LivePower from "./LivePower.jsx";
 
 export default function AssetDetails({ asset, status }) {
   console.log("render: AssetDetails");
@@ -8,10 +9,11 @@ export default function AssetDetails({ asset, status }) {
   }
 
   return (
-    <section  className="asset-details">
+    <section className="asset-details">
       <h2>Details: {asset.id}</h2>
       <StatusBadge status={status} />
       <p>Rated power: {asset.ratedKw} kW</p>
+      <LivePower assetId={asset.id} ratedKw={asset.ratedKw} />
     </section>
   );
 }

@@ -1,6 +1,6 @@
 import AssetCard from "./AssetCard.jsx";
 
-const AssetList = ({ assets, statusById, onSelect }) => {
+const AssetList = ({ assets, statusById, selectedId, onSelect }) => {
   console.log("render: AssetList");
 
   return (
@@ -12,6 +12,7 @@ const AssetList = ({ assets, statusById, onSelect }) => {
           key={asset.id}
           asset={asset}
           status={statusById[asset.id]}
+          isSelected={asset.id === selectedId}
           onSelect={onSelect}
         />
       ))}

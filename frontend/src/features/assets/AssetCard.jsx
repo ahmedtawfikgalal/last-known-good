@@ -1,8 +1,8 @@
 import StatusBadge from "../../shared/StatusBadge.jsx";
 
-const AssetCard = ({ asset, status, onSelect }) => {
+const AssetCard = ({ asset, status, isSelected, onSelect }) => {
   return (
-    <article className="asset-card">
+    <article className={isSelected ? "asset-card is-selected" : "asset-card"}>
       <p className="asset-id">{asset.id}</p>
       <StatusBadge status={status} />
       <p>{asset.siteId}</p>
