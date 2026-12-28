@@ -19,6 +19,7 @@ const AssetCard = ({asset,status,onSelect}) =>{
         </p>
 <button type="button" onClick={()=>onSelect(asset.id)}>  details
 </button>
+<input placeholder="Note" />
         </article>
     )
 }
