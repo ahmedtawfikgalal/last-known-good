@@ -1,4 +1,5 @@
 import StatusBadge from "../../shared/StatusBadge.jsx";
+import PowerValue from "./PowerValue.jsx";
 
 const AssetCard = ({ asset, status, isSelected, onSelect }) => {
   return (
@@ -9,6 +10,7 @@ const AssetCard = ({ asset, status, isSelected, onSelect }) => {
       <p>
         {asset.type}, {asset.ratedKw} kW
       </p>
+      <PowerValue pointId={`${asset.id}.power`} />
       <button type="button" onClick={() => onSelect(asset.id)}>
         Details
       </button>
